@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <script src="/src/script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Karla:200,300,regular,500,600,700,800,200italic,300italic,italic,500italic,600italic,700italic,800italic"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main class="container">
+      <div class="header-container">
+        <h1>Generate a <span>random password</span></h1>
+        <h2>Never use an insecure password again.</h2>
+      </div>
+      <div class="main-container">
+        <button type="button" id="btnGeneratePasswords" class="btn-generate">
+          Generate passwords
+        </button>
+        <div id="settings" class="settings">
+          <div
+            class="settings-panel"
+          >
+            <form class="settings-options">
+              <label for="lengthInput" class="settings-option">
+                <p class="settings-label">Length of your Password</p>
+                <input
+                  type="text"
+                  name="lengthInput"
+                  id="lengthInput"
+                  class="settings-inputText"
+                  maxlength="3"
+                  inputmode="numeric"
+                  pattern="[0-9]"
+                  value="12"
+                />
+              </label>
+              <label for="uppercaseInput" class="settings-option">
+                <p class="settings-label">Includes upper letters</p>
+                <div class="settings-option-container">
+                  <input
+                    type="checkbox"
+                    name="uppercaseInput"
+                    id="uppercaseInput"
+                    class="settings-input"
+                  />
+                  <span class="settings-input-track">
+                    <span class="settings-input-indicator"></span>
+                  </span>
+                </div>
+              </label>
+              <label for="lowercaseInput" class="settings-option">
+                <p class="settings-label">Includes lower letters</p>
+                <div class="settings-option-container">
+                  <input
+                    type="checkbox"
+                    name="lowercaseInput"
+                    id="lowercaseInput"
+                    class="settings-input"
+                  />
+                  <span class="settings-input-track">
+                    <span class="settings-input-indicator"></span>
+                  </span>
+                </div>
+              </label>
+              <label for="numbercaseInput" class="settings-option">
+                <p class="settings-label">Includes Numbers</p>
+                <div class="settings-option-container">
+                  <input
+                    type="checkbox"
+                    name="numbercaseInput"
+                    id="numbercaseInput"
+                    class="settings-input"
+                  />
+                  <span class="settings-input-track">
+                    <span class="settings-input-indicator"></span>
+                  </span>
+                </div>
+              </label>
+              <label for="specialcaseInput" class="settings-option">
+                <p class="settings-label">Includes Symbols</p>
+                <div class="settings-option-container">
+                  <input
+                    type="checkbox"
+                    name="specialcaseInput"
+                    id="specialcaseInput"
+                    class="settings-input"
+                  />
+                  <span class="settings-input-track">
+                    <span class="settings-input-indicator"></span>
+                  </span>
+                </div>
+              </label>
+            </form>
+          </div>
+        </div>
+      </div>
+      <form class="output-container">
+        <div class="onput-container">
+          <label for="outputInputOne"></label>
+          <input
+            type="text"
+            name="outputInputOne"
+            id="outputInputOne"
+            class="output-input"
+            readonly
+          />
+        </div>
+        <div class="onput-container">
+          <label for="outputInputTwo"></label>
+          <input
+            type="text"
+            name="outputInputTwo"
+            id="outputInputTwo"
+            class="output-input"
+            readonly
+          />
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
